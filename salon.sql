@@ -151,6 +151,8 @@ ALTER TABLE ONLY public.services ALTER COLUMN service_id SET DEFAULT nextval('pu
 --
 
 COPY public.appointments (appointment_id, customer_id, service_id, "time") FROM stdin;
+7	6	1	10:30
+8	6	2	11am
 \.
 
 
@@ -178,7 +180,7 @@ COPY public.services (service_id, name) FROM stdin;
 -- Name: appointments_appointment_id_seq; Type: SEQUENCE SET; Schema: public; Owner: freecodecamp
 --
 
-SELECT pg_catalog.setval('public.appointments_appointment_id_seq', 6, true);
+SELECT pg_catalog.setval('public.appointments_appointment_id_seq', 8, true);
 
 
 --
